@@ -175,8 +175,8 @@ Le modèle n'est pas dans l'image : il arrive au lancement par un volume en lect
 
 ## 8. Le rendu Git
 
-- Lien de la pull request : …
-- Le tag `tp6` existe sur GitHub : oui / non
+- Lien de la pull request : https://github.com/Anas-7bx/maintai-g1/pull/15
+- Le tag `tp6` existe sur GitHub : oui
 - `git status` avant le commit : `.env`, `models/` ou `data/*.csv` apparaissaient-ils ? **non** (exclus par `.gitignore` ; `mlflow.db` non plus)
 
 ## 9. Ce qui reste flou
