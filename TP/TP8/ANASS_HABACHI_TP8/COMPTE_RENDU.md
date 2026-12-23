@@ -270,11 +270,13 @@ devant le bon à 0,507. On compare donc les scores d'une même question entre eu
 
 Branche, commits, lien de la pull request, état de la CI (verte ?) :
 
-- Branche du rendu, dans le dépôt du groupe `maintai-g1` : `tp8-anass`. Fichiers rendus, dans `TP/TP8/ANASS_HABACHI_TP8` :
-  ce compte rendu et `docs/adr/007-taille-des-morceaux.md`.
+- Branche du rendu, dans le dépôt du groupe `maintai-g1` : `tp8-anass`, puis `tp8-anass-code`. Fichiers rendus, dans `TP/TP8/ANASS_HABACHI_TP8` :
+  ce compte rendu, `docs/adr/007-taille-des-morceaux.md`, `maintai/llm.py` et `maintai/rag/index.py`.
 - Tests sur mon PC : 73 passed, et `ruff check` sans erreur.
-- Pull request : …
-- CI : …
+- Pull request : https://github.com/Anas-7bx/maintai-g1/pull/23 (compte rendu et ADR 007, fusionnée), puis une seconde
+  pour `llm.py` et `index.py`.
+- CI : elle ne s'est pas lancée sur cette pull request, car le dépôt du groupe n'a pas de workflow à sa racine. Les
+  contrôles ont été faits sur mon PC.
 
 ## 7. Ce qui reste flou
 
